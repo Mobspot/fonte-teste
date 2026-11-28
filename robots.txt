@@ -1,0 +1,5 @@
+User-agent: PlanetaZonaSulBot
+Allow: /
+
+User-agent: *
+Disallow: /
